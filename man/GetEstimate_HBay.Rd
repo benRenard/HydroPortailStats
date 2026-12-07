@@ -70,7 +70,7 @@ A list with the following components:
     \item{fx}{numeric vector, corresponding values f(x)}
 }
 \description{
-Bayesian estimation of a GEV or Gumbel distribution based on a mixed sample containing 
+Bayesian estimation of a distribution based on a mixed sample containing 
 point (i.e. perfectly known) or interval (i.e. known to be within bounds) data.
 Systematic errors induced by rating curve errors can also be accounted for. 
 Returns MCMC samples from the posterior distribution.
